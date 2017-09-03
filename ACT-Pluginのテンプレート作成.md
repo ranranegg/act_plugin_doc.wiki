@@ -1,4 +1,4 @@
-# ACTプラグイン
+# ACT Pluginのテンプレート作成
 
 ## Visual Studioで新しいプロジェクトの作成
 
